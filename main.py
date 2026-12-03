@@ -33,7 +33,7 @@ import sys
 # last few words. The pair is unexpected: selling warmth to the thing
 # that makes warmth. Audit swapped "warming everyone else" for
 # "warming the whole planet": more concrete and visual, same
-# punchline. 147 characters, one line.
+# punchline. 148 characters, one line.
 ENTRY = ("Heated blanket, yours for just $10: the sun has spent "
          "four billion years warming the whole planet, so tonight "
          "it deserves to feel warm for a change.")
